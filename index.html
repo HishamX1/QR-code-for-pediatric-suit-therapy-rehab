@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Suit Therapy — Resources &amp; Research References</title>
+  <style>
+    :root {
+      --navy: #0C3F83;
+      --border-blue: #004AAD;
+      --sky: #60A6F7;
+      --pale-blue: #D3E7FE;
+      --ink: #0F172A;
+      --muted: #475569;
+      --bg: #F4F8FD;
+      --white: #FFFFFF;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif;
+      background: radial-gradient(circle at top right, #E2EEFE 0%, var(--bg) 55%);
+      color: var(--ink);
+      display: flex;
+      justify-content: center;
+      padding: 28px 16px 48px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 560px;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 24px;
+      animation: fadeDown 0.55s ease-out both;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--pale-blue);
+      color: var(--navy);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      margin: 0 0 6px;
+      font-size: 32px;
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      color: #090D16;
+    }
+
+    .subtitle {
+      margin: 0;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--navy);
+    }
+
+    .section-label {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 22px 4px 10px;
+      animation: fadeUp 0.5s ease-out both;
+    }
+
+    .link-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      background: var(--white);
+      border: 1.5px solid #CFE1FB;
+      border-left: 5px solid var(--navy);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin-bottom: 12px;
+      text-decoration: none;
+      color: var(--ink);
+      box-shadow: 0 4px 14px rgba(12, 63, 131, 0.06);
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+      animation: fadeUp 0.55s ease-out both;
+    }
+
+    .link-card.featured {
+      border-left-color: var(--sky);
+      background: linear-gradient(135deg, #FFFFFF 0%, #F2F7FF 100%);
+      border-color: var(--border-blue);
+    }
+
+    .link-card:nth-of-type(1) { animation-delay: 0.08s; }
+    .link-card:nth-of-type(2) { animation-delay: 0.16s; }
+    .link-card:nth-of-type(3) { animation-delay: 0.24s; }
+    .link-card:nth-of-type(4) { animation-delay: 0.32s; }
+
+    .link-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 24px rgba(12, 63, 131, 0.13);
+      border-color: var(--border-blue);
+    }
+
+    .link-title {
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--navy);
+      margin: 0 0 4px;
+      line-height: 1.3;
+    }
+
+    .link-desc {
+      font-size: 13px;
+      color: var(--muted);
+      margin: 0;
+      line-height: 1.4;
+    }
+
+    .arrow {
+      flex-shrink: 0;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: var(--pale-blue);
+      color: var(--navy);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 15px;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .link-card:hover .arrow {
+      transform: translateX(3px);
+      background: var(--navy);
+      color: var(--white);
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 26px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--navy);
+      opacity: 0.85;
+      animation: fadeUp 0.6s ease-out 0.38s both;
+    }
+
+    @keyframes fadeDown {
+      from { opacity: 0; transform: translateY(-10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div class="badge">Pediatric Rehabilitation</div>
+      <h1>SUIT THERAPY</h1>
+      <p class="subtitle">Support &bull; Feedback &bull; Repetition</p>
+    </header>
+
+    <div class="section-label">Equipment &amp; Clinical Guide</div>
+    <a class="link-card featured" href="https://suittherapy.com/universal-exercise-unit" target="_blank" rel="noopener">
+      <div>
+        <div class="link-title">Universal Exercise Unit (TheraSuit&reg;)</div>
+        <p class="link-desc">Official clinical guide to the Spider Cage / UEU protocols and equipment.</p>
+      </div>
+      <span class="arrow">&rarr;</span>
+    </a>
+
+    <div class="section-label">Peer-Reviewed Research References</div>
+    <a class="link-card" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6648185/" target="_blank" rel="noopener">
+      <div>
+        <div class="link-title">Clinical Aspects &amp; Effectiveness of Suit Therapies for Cerebral Palsy</div>
+        <p class="link-desc">Systematic review of 29 studies on proximal stability, gross motor function, and gait (PMC6648185).</p>
+      </div>
+      <span class="arrow">&rarr;</span>
+    </a>
+
+    <a class="link-card" href="https://pubmed.ncbi.nlm.nih.gov/26613800/" target="_blank" rel="noopener">
+      <div>
+        <div class="link-title">Efficacy of Suit Therapy on Functioning in Children &amp; Adolescents with CP</div>
+        <p class="link-desc">Systematic review and meta-analysis evaluating gross motor outcomes (PubMed 26613800).</p>
+      </div>
+      <span class="arrow">&rarr;</span>
+    </a>
+
+    <a class="link-card" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5628369/" target="_blank" rel="noopener">
+      <div>
+        <div class="link-title">Effects of Therapeutic Suits in Children with Cerebral Palsy</div>
+        <p class="link-desc">Systematic review comparing dynamic orthoses, TheraSuit, and AdeliSuit protocols (PMC5628369).</p>
+      </div>
+      <span class="arrow">&rarr;</span>
+    </a>
+
+    <footer class="footer">
+      Under the Supervision of Prof. Molham Fayed
+    </footer>
+  </main>
+</body>
+</html>
